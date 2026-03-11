@@ -1,0 +1,8 @@
+com\biblioteca\entidades\Usuario.class
+Main.class
+com\biblioteca\entidades\Categoria.class
+BibliotecaJPA.class
+com\biblioteca\entidades\Libro.class
+com\biblioteca\util\JPAUtil.class
+com\biblioteca\entidades\Credencial.class
+com\biblioteca\entidades\Autor.class
